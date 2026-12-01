@@ -2,10 +2,6 @@
 
 🟢 **[Published Proofs](./proofs)** `883`
 
-<!-- oeis-sequential-progress:start -->
-🔵 **OEIS checkpoint** `A000123`
-<!-- oeis-sequential-progress:end -->
-
 One [OEIS](https://oeis.org/) sequence, one AI proof at a time.
 
 Advancing the frontiers of mathematics through rigorous proofs, novel insights, and meaningful progress toward unresolved conjectures.
