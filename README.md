@@ -1,6 +1,6 @@
 # OEIS Primes
 
-🟢 **[Published Proofs](./proofs)** `879`
+🟢 **[Published Proofs](./proofs)** `880`
 
 <!-- oeis-sequential-progress:start -->
 🔵 **OEIS checkpoint** `Not started`
