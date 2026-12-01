@@ -1,6 +1,6 @@
 # OEIS Primes
 
-🟢 **[Published Proofs](./proofs)** `894`
+🟢 **[Published Proofs](./proofs)** `896`
 
 One [OEIS](https://oeis.org/) sequence, one AI proof at a time.
 
