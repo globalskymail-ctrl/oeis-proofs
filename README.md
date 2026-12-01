@@ -1,14 +1,14 @@
 # OEIS Primes
 
-🟢 **[Published Proofs](./proofs)** `880`
+🟢 **[Published Proofs](./proofs)** `882`
 
 <!-- oeis-sequential-progress:start -->
-🔵 **OEIS checkpoint** `Not started`
-**Next OEIS entry:** `A000001`
-**Entries screened:** `0 / Not yet established`
-**Prime-related candidates identified:** `0`
+🔵 **OEIS checkpoint** `A000013`
+**Next OEIS entry:** `A000014`
+**Entries screened:** `13 / Not yet established`
+**Prime-related candidates identified:** `10`
 **Database coverage:** `Not yet established (initial full pass)`
-**OEIS database revision:** `Not yet established`
+**OEIS database revision:** `5a2bbe4e2ce4b3305cd79b97086d1bf308a33fb7`
 **Last updated:** `2026-12-01`
 [Official OEIS database](https://github.com/oeis/oeisdata)
 <!-- oeis-sequential-progress:end -->
