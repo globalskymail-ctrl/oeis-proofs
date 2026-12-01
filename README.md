@@ -3,14 +3,7 @@
 🟢 **[Published Proofs](./proofs)** `882`
 
 <!-- oeis-sequential-progress:start -->
-🔵 **OEIS checkpoint** `A000013`
-**Next OEIS entry:** `A000014`
-**Entries screened:** `13 / Not yet established`
-**Prime-related candidates identified:** `10`
-**Database coverage:** `Not yet established (initial full pass)`
-**OEIS database revision:** `5a2bbe4e2ce4b3305cd79b97086d1bf308a33fb7`
-**Last updated:** `2026-12-01`
-[Official OEIS database](https://github.com/oeis/oeisdata)
+🔵 **OEIS checkpoint** `A000023`
 <!-- oeis-sequential-progress:end -->
 
 One [OEIS](https://oeis.org/) sequence, one AI proof at a time.
