@@ -2,6 +2,17 @@
 
 🟢 **[Published Proofs](./proofs)** `879`
 
+<!-- oeis-sequential-progress:start -->
+🔵 **OEIS checkpoint** `Not started`
+**Next OEIS entry:** `A000001`
+**Entries screened:** `0 / Not yet established`
+**Prime-related candidates identified:** `0`
+**Database coverage:** `Not yet established (initial full pass)`
+**OEIS database revision:** `Not yet established`
+**Last updated:** `2026-12-01`
+[Official OEIS database](https://github.com/oeis/oeisdata)
+<!-- oeis-sequential-progress:end -->
+
 One [OEIS](https://oeis.org/) sequence, one AI proof at a time.
 
 Advancing the frontiers of mathematics through rigorous proofs, novel insights, and meaningful progress toward unresolved conjectures.
