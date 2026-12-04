@@ -1,8 +1,8 @@
 # OEIS Primes
 
-🟢 **[Published Proofs](./proofs)** `1130`
+🟢 **[Published Proofs](./proofs)** `1133`
 
-🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A000912)** `A000912`
+🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A000980)** `A000980`
 
 One [OEIS](https://oeis.org/) sequence, one AI proof at a time.
 
