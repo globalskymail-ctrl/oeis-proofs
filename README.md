@@ -1,6 +1,6 @@
 # OEIS Primes
 
-🟢 **[Published Proofs](./proofs)** `1220`
+🟢 **[Published Proofs](./proofs)** `1223`
 
 🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A002647)** `A002647`
 
