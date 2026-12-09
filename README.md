@@ -2,7 +2,7 @@
 
 🟢 **[Published Proofs](./proofs)** `1520`
 
-🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A014140)** `A014140`
+🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A014198)** `A014198`
 
 One [OEIS](https://oeis.org/) sequence, one AI proof at a time.
 
