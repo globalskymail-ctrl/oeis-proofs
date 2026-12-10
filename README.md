@@ -1,5 +1,5 @@
 # AI Proofs for [OEIS](https://oeis.org/) Prime Sequences
 
-🟢 **[Published Proofs](./proofs)** `1580`
+🟢 **[Published Proofs](./proofs)** `1581`
 
-🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A015832)** `A015832`
+🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A015833)** `A015833`
