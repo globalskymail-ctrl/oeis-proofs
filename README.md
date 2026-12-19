@@ -1,3 +1,3 @@
-🟢 **[Published Proofs](./proofs)** `2756`
+🟢 **[Published Proofs](./proofs)** `2757`
 
-🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A040001)** `A040001`
+🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A040003)** `A040003`
