@@ -4,7 +4,7 @@
 
 ## Crown Jewel Proofs
 
-Ten curated highlights, selected for mathematical substance, scope, surprise, and variety. The manuscripts are AI-authored and internally checked, not independently human peer reviewed. Some apply established theorems; no historical priority is claimed. The initial selection screened the titles and available abstracts or opening theorem statements of all 3,383 published PDFs, followed by full-text review of shortlisted proofs.
+Ten curated highlights, selected for mathematical substance, scope, surprise, and variety. The manuscripts are AI-authored and internally checked, not independently human peer reviewed.
 
 | Proof PDF | Mathematical highlight | Scope |
 | --- | --- | --- |
