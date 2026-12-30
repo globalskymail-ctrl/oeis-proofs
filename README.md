@@ -1,6 +1,6 @@
-🟢 **[Published Proofs](./proofs)** `4429`
+🟢 **[Published Proofs](./proofs)** `4430`
 
-🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A060416)** `A060416`
+🔵 **[OEIS Sequential Checkpoint](https://oeis.org/A060420)** `A060420`
 
 ## Crown Jewel Proofs
 
